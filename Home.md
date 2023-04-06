@@ -6,3 +6,8 @@ sudo cp nesfr_system /usr/local/bin
 sudo mkdir -p /usr/local/share/nesfr_system/config
 sudo cp config/main.config  /usr/local/share/nesfr_system/config/
 ```
+
+## launch
+```
+ros2 launch nesfr7_simple_bringup nesfr7_simple.launch.py namespace:=nesfr7_01
+```
