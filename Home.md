@@ -9,5 +9,7 @@ sudo cp config/main.config  /usr/local/share/nesfr_system/config/
 
 ## launch
 ```
+source /opt/ros/galactic/setup.bash
+source ./install/setup.bash
 ros2 launch nesfr7_simple_bringup nesfr7_simple.launch.py namespace:=nesfr7_01
 ```
