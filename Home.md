@@ -6,7 +6,9 @@ sudo cp nesfr_system /usr/local/bin
 sudo mkdir -p /usr/local/share/nesfr_system/config
 sudo cp config/main.config  /usr/local/share/nesfr_system/config/
 ```
-
+```
+/usr/local/bin/nesfr_system  --config /usr/local/share/nesfr_system/config/main.config
+```
 ## launch
 ```
 source /opt/ros/galactic/setup.bash
